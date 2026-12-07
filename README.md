@@ -1,8 +1,8 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,24&height=180&section=header&text=Olá,%20eu%20sou%20o%20Yan!&fontSize=40&fontColor=ffffff)
+![Cabeçalho](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,24&height=180&section=header&text=Olá,%20eu%20sou%20o%20Yan!&fontSize=40&fontColor=ffffff)
 
-### 💜 Em formação para Desenvolvedor Full Stack
+### 💜 Aprendendo e construindo meu caminho como desenvolvedor
 
 ![Status](https://img.shields.io/badge/status-aprendendo-8A2BE2?style=for-the-badge)
 ![HTML](https://img.shields.io/badge/HTML-7C3AED?style=for-the-badge&logo=html5&logoColor=white)
@@ -10,7 +10,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-6D28D9?style=for-the-badge&logo=javascript&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-5B21B6?style=for-the-badge&logo=git&logoColor=white)
 
-[🌐 Ver meu portfólio](https://07yanx.github.io)
+[🌐 Visite meu portfólio](https://07yanx.github.io)
 
 </div>
 
@@ -18,54 +18,44 @@
 
 ## 👋 Sobre mim
 
-Sou o Yan, estou começando na programação com o objetivo de trabalhar como desenvolvedor full stack ou front-end. Uso o GitHub para guardar e mostrar minha evolução, projeto por projeto.
+Sou o Yan e estou começando na programação com o objetivo de me tornar desenvolvedor front-end ou full stack. Aqui compartilho meus projetos e acompanho minha evolução — um passo de cada vez! 🚀
 
-## 🧪 Projetos em destaque
+## 🧪 Projetos para conhecer
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>🛍️ Loja exemplo</h3>
-      <p>Um projeto de loja para praticar a construção de experiências para a web.</p>
-      <a href="https://github.com/07yanx/loja-exemplo">Ver repositório →</a>
-    </td>
-    <td width="50%">
-      <h3>🏋️ Workout Tracker</h3>
-      <p>Um rastreador de treinos para acompanhar a jornada fitness.</p>
-      <a href="https://github.com/07yanx/workout-tracker">Ver repositório →</a>
-    </td>
-  </tr>
-</table>
+| Projeto | Sobre | Link |
+|---|---|---|
+| 🛍️ **Loja exemplo** | Projeto para praticar a criação de páginas para a web. | [Abrir projeto](https://github.com/07yanx/loja-exemplo) |
+| 🏋️ **Workout Tracker** | Um rastreador de treinos para acompanhar a jornada fitness. | [Abrir projeto](https://github.com/07yanx/workout-tracker) |
+| 🌐 **Meu portfólio** | Meu espaço na web para apresentar meu trabalho. | [Visitar site](https://07yanx.github.io) |
 
-## 📊 Meu progresso
+## 📊 Minha jornada de aprendizado
 
 <div align="center">
   <img src="progresso.svg" alt="Meu progresso de aprendizado" width="640">
 </div>
 
-## 🎯 O que estou fazendo agora
+*Os níveis são uma estimativa pessoal e mudam conforme pratico e aprendo.*
 
-- 📚 Estudando lógica de programação e algoritmos
-- 🌐 Aprendendo HTML, CSS e JavaScript
-- 🚀 Evoluindo meu site de portfólio
+## 🎯 No que estou focado
 
-## 🗺️ Próximos passos
+- 📚 Praticar lógica de programação e algoritmos
+- 🌐 Aprender e aplicar HTML, CSS e JavaScript
+- ✨ Melhorar meu portfólio e meus projetos
+
+## 🗺️ Próximas etapas
 
 - [x] Criar meu perfil e meu README
 - [x] Publicar meu primeiro site
-- [ ] Aprender JavaScript a fundo
-- [ ] Estudar React
-- [ ] Aprender back-end (Node.js) e banco de dados
+- [ ] Aprofundar meus conhecimentos em JavaScript
+- [ ] Começar a estudar React
+- [ ] Explorar Node.js e bancos de dados
 
----
+## 💜 Um projeto de cada vez
+
+Cada repositório aqui representa uma parte do meu aprendizado. Volte mais tarde para ver as novidades — ainda tem muita coisa legal vindo por aí! 👀
 
 <div align="center">
 
-### 📈 Minha atividade no GitHub
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=07yanx&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Estatísticas do GitHub de Yan">
-<img height="165" src="https://streak-stats.demolab.com?user=07yanx&theme=tokyonight&hide_border=true" alt="Sequência de contribuições de Yan">
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,24&height=100&section=footer)
+![Rodapé](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,24&height=100&section=footer)
 
 </div>

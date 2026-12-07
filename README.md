@@ -36,6 +36,16 @@ Sou o Yan e estou começando na programação com o objetivo de me tornar desenv
 
 *Os níveis são uma estimativa pessoal e mudam conforme pratico e aprendo.*
 
+## 🔥 Minha sequência de atividade no GitHub
+
+<div align="center">
+
+![Sequência de contribuições](https://streak-stats.demolab.com?user=07yanx&theme=purple&hide_border=true&locale=pt_BR)
+
+</div>
+
+*O foguinho mostra os dias consecutivos em que fiz pelo menos uma contribuição pública no GitHub. Ele não conta quantas vezes entrei na conta; o GitHub não disponibiliza esse dado publicamente.*
+
 ## 🎯 No que estou focado
 
 - 📚 Praticar lógica de programação e algoritmos

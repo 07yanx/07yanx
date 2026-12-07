@@ -18,7 +18,7 @@
 
 ## 👋 Sobre mim
 
-Sou o Yan e estou começando na programação com o objetivo de me tornar desenvolvedor front-end ou full stack. Aqui compartilho meus projetos e acompanho minha evolução — um passo de cada vez! 🚀
+Sou o Yan e estou começando na programação com o objetivo de me tornar desenvolvedor front-end ou full stack. Aqui compartilho meus projetos e acompanho minha evolução — um passo de cada vez.
 
 ## 🧪 Projetos para conhecer
 
@@ -27,6 +27,12 @@ Sou o Yan e estou começando na programação com o objetivo de me tornar desenv
 | 🛍️ **Loja exemplo** | Projeto para praticar a criação de páginas para a web. | [Abrir projeto](https://github.com/07yanx/loja-exemplo) |
 | 🏋️ **Workout Tracker** | Um rastreador de treinos para acompanhar a jornada fitness. | [Abrir projeto](https://github.com/07yanx/workout-tracker) |
 | 🌐 **Meu portfólio** | Meu espaço na web para apresentar meu trabalho. | [Visitar site](https://07yanx.github.io) |
+
+## 💜 Cartão do perfil
+
+<div align="center">
+  <img src="cartao-roxo.svg" alt="Cartão roxo do perfil do Yan" width="640">
+</div>
 
 ## 📊 Minha jornada de aprendizado
 
@@ -40,7 +46,7 @@ Sou o Yan e estou começando na programação com o objetivo de me tornar desenv
 
 <div align="center">
 
-![Sequência de contribuições](https://streak-stats.demolab.com?user=07yanx&hide_border=true&locale=pt_BR&background=1A1025&stroke=7C3AED&ring=A855F7&fire=C084FC&currStreakNum=F5F3FF&sideNums=E9D5FF&currStreakLabel=C084FC&sideLabels=C084FC&dates=D8B4FE)
+![Sequência de contribuições](https://streak-stats.demolab.com?user=07yanx&hide_border=true&locale=pt_BR&background=1A1025&stroke=7C3AED&ring=A855F7&fire=C084FC&currStreakNum=F5F3FF&sideNums=E9D5FF&sideLabels=C4B5FD&dates=A78BFA&excludeDays=)
 
 </div>
 

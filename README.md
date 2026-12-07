@@ -40,7 +40,7 @@ Sou o Yan e estou começando na programação com o objetivo de me tornar desenv
 
 <div align="center">
 
-![Sequência de contribuições](https://streak-stats.demolab.com?user=07yanx&hide_border=true&locale=pt_BR&background=1A1025&stroke=7C3AED&ring=A855F7&fire=C084FC&currStreakNum=F5F3FF&sideNums=E9D5FF&sideLabels=C4B5FD&dates=A78BFA&excludeDays=)
+![Sequência de contribuições](https://streak-stats.demolab.com?user=07yanx&hide_border=true&locale=pt_BR&background=1A1025&stroke=7C3AED&ring=A855F7&fire=C084FC&currStreakNum=F5F3FF&sideNums=E9D5FF&sideLabels=C4B5FD&dates=A78BFA&excludeDays=&currStreakLabel=C084FC)
 
 </div>
 

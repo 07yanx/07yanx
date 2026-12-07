@@ -1,51 +1,29 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,24&height=180&section=header&text=Olá,%20eu%20sou%20o%20Yan!&fontSize=40&fontColor=ffffff)
+# 07yanx
 
-### 💜 Em formação para Desenvolvedor Full Stack
-
-![Status](https://img.shields.io/badge/status-aprendendo-8A2BE2?style=for-the-badge)
-![HTML](https://img.shields.io/badge/HTML-7C3AED?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-9333EA?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-6D28D9?style=for-the-badge&logo=javascript&logoColor=white)
-![Git](https://img.shields.io/badge/Git-5B21B6?style=for-the-badge&logo=git&logoColor=white)
+**Desenvolvedor front-end em início de carreira**
 
 </div>
 
----
+## Tecnologias
 
-## 👋 Sobre mim
+<p>
+  <img src="https://img.shields.io/badge/HTML-7c3aed?style=flat-square&logo=html5&logoColor=white" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-7c3aed?style=flat-square&logo=css3&logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/JavaScript-7c3aed?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Git-7c3aed?style=flat-square&logo=git&logoColor=white" alt="Git">
+</p>
 
-Sou o Yan, estou começando na programação com o objetivo de trabalhar como desenvolvedor full stack ou front-end. Uso o GitHub para guardar e mostrar minha evolução, projeto por projeto.
-
-## 📊 Meu progresso
+## Projetos
 
 <div align="center">
-  <img src="progresso.svg" alt="Meu progresso de aprendizado" width="640">
+  <a href="https://github.com/07yanx/Psychologist-Project"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=07yanx&repo=Psychologist-Project&bg_color=0d1117&title_color=a855f7&icon_color=a855f7&text_color=c9d1d9&border_color=7c3aed" alt="Psychologist-Project"></a>
+  <a href="https://github.com/07yanx/workout-tracker"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=07yanx&repo=workout-tracker&bg_color=0d1117&title_color=a855f7&icon_color=a855f7&text_color=c9d1d9&border_color=7c3aed" alt="workout-tracker"></a>
+  <a href="https://github.com/07yanx/loja-exemplo"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=07yanx&repo=loja-exemplo&bg_color=0d1117&title_color=a855f7&icon_color=a855f7&text_color=c9d1d9&border_color=7c3aed" alt="loja-exemplo"></a>
+  <a href="https://github.com/07yanx/07yanx.github.io"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=07yanx&repo=07yanx.github.io&bg_color=0d1117&title_color=a855f7&icon_color=a855f7&text_color=c9d1d9&border_color=7c3aed" alt="07yanx.github.io"></a>
 </div>
 
+## Contato
 
-## 🎯 O que estou fazendo agora
-
-- 📚 Estudando lógica de programação e algoritmos
-- 🌐 Aprendendo HTML, CSS e JavaScript
-- 🚀 Construindo meu primeiro projeto: um site de portfólio
-
-
-## 🗺️ Próximos passos
- [x] Criar meu perfil e meu README
-- [x] Publicar meu primeiro site
-- [ ] Aprender JavaScript a fundo
-- [ ] Estudar React
-- [ ] Aprender back-end (Node.js) e banco de dados
-
-
-Em breve!
-
----
-
-<div align="center">
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,24&height=100&section=footer)
-
-</div>
+[Portfólio](https://07yanx.github.io)

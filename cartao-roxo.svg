@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Cartão roxo do Yan</title>
+  <desc id="desc">Um cartão em tons de roxo que celebra a jornada de aprendizado de Yan em desenvolvimento web.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1025"/>
+      <stop offset="0.55" stop-color="#4c1d95"/>
+      <stop offset="1" stop-color="#7e22ce"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9d5ff" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#c084fc" stop-opacity=".04"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="32" fill="url(#background)"/>
+  <circle cx="1030" cy="42" r="210" fill="url(#glow)"/>
+  <circle cx="1100" cy="310" r="155" fill="none" stroke="#d8b4fe" stroke-opacity=".2" stroke-width="2"/>
+  <circle cx="1100" cy="310" r="110" fill="none" stroke="#d8b4fe" stroke-opacity=".16" stroke-width="2"/>
+  <path d="M0 292 C220 248 370 350 590 300 S930 246 1200 292" fill="none" stroke="#e9d5ff" stroke-opacity=".14" stroke-width="2"/>
+  <rect x="64" y="60" width="8" height="240" rx="4" fill="#d8b4fe"/>
+  <text x="104" y="130" fill="#e9d5ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" letter-spacing="5">OLÁ, EU SOU O</text>
+  <text x="100" y="210" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700">Yan <tspan fill="#d8b4fe">✦</tspan></text>
+  <text x="104" y="258" fill="#f3e8ff" font-family="Arial, Helvetica, sans-serif" font-size="25">Aprendendo, criando e evoluindo na programação.</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">
+    <rect x="104" y="286" width="78" height="32" rx="16" fill="#ffffff" fill-opacity=".13" stroke="#e9d5ff" stroke-opacity=".35"/>
+    <text x="143" y="307" fill="#ffffff" text-anchor="middle">HTML</text>
+    <rect x="192" y="286" width="66" height="32" rx="16" fill="#ffffff" fill-opacity=".13" stroke="#e9d5ff" stroke-opacity=".35"/>
+    <text x="225" y="307" fill="#ffffff" text-anchor="middle">CSS</text>
+    <rect x="268" y="286" width="118" height="32" rx="16" fill="#ffffff" fill-opacity=".13" stroke="#e9d5ff" stroke-opacity=".35"/>
+    <text x="327" y="307" fill="#ffffff" text-anchor="middle">JavaScript</text>
+  </g>
+</svg>

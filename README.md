@@ -1,6 +1,6 @@
 <div align="center">
 
-![Cabeçalho](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,24&height=180&section=header&text=Olá,%20eu%20sou%20o%20Yan!&fontSize=40&fontColor=ffffff)
+![Meu cartão](cartao-roxo.svg)
 
 ### 💜 Aprendendo e construindo meu caminho como desenvolvedor
 
@@ -27,12 +27,6 @@ Sou o Yan e estou começando na programação com o objetivo de me tornar desenv
 | 🛍️ **Loja exemplo** | Projeto para praticar a criação de páginas para a web. | [Abrir projeto](https://github.com/07yanx/loja-exemplo) |
 | 🏋️ **Workout Tracker** | Um rastreador de treinos para acompanhar a jornada fitness. | [Abrir projeto](https://github.com/07yanx/workout-tracker) |
 | 🌐 **Meu portfólio** | Meu espaço na web para apresentar meu trabalho. | [Visitar site](https://07yanx.github.io) |
-
-## 💜 Cartão do perfil
-
-<div align="center">
-  <img src="cartao-roxo.svg" alt="Cartão roxo do perfil do Yan" width="640">
-</div>
 
 ## 📊 Minha jornada de aprendizado
 

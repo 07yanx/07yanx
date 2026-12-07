@@ -2,7 +2,7 @@
 
 ![Meu cartão](cartao-roxo.svg)
 
-### 💜 Aprendendo e construindo meu caminho como desenvolvedor
+### 💻 Aprendendo e construindo meu caminho como desenvolvedor
 
 ![Status](https://img.shields.io/badge/status-aprendendo-8A2BE2?style=for-the-badge)
 ![HTML](https://img.shields.io/badge/HTML-7C3AED?style=for-the-badge&logo=html5&logoColor=white)
@@ -60,7 +60,7 @@ Sou o Yan e estou começando na programação com o objetivo de me tornar desenv
 - [ ] Começar a estudar React
 - [ ] Explorar Node.js e bancos de dados
 
-## 💜 Um projeto de cada vez
+## 🚀 Um projeto de cada vez
 
 Cada repositório aqui representa uma parte do meu aprendizado. Volte mais tarde para ver as novidades — ainda tem muita coisa legal vindo por aí! 👀
 
